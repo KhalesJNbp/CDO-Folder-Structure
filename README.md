@@ -1,0 +1,2 @@
+# CDO-Folder-Structure
+Folders
